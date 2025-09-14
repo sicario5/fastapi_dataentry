@@ -1,0 +1,9 @@
+we create environment a virtual so that fastapi things run on it not every folder globally
+ python -m venv fastapienv
+
+go to script run the activate path file path
+for deactivate just run "deactivate"
+pip install sqlalchemy(connector) psycopg2(driver of postgres sql)
+
+pip install "fastapi[standard]"
+pip install 'uvicorn[standard]'
